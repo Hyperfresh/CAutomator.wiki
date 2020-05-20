@@ -1,6 +1,6 @@
 **Role management**
-- `-role`: **Level 30+ only**: Add or edit your custom role: `-role <name> #<hex colour>` - **`#` MUST BE IMPLIED**
-- `-delrole`: **Level 30+ only**: Remove your custom role
+- `-role <name> #[hex colour]`: **Level 30+ only**: Add or edit your custom role. When creating your role, hex code must be given.
+- `-delrole`: **Level 30+ only**: Remove your custom role.
 
 **Utility**
 - `-speed`: See how fast my host's network is!
@@ -10,15 +10,15 @@
 - `-help`: Tells you where to find commands.
 - `-os`: Tells you information on the OS the bot is running on.
 - `-time`: Tells you current time in South Australia.
-- `-ping`: Pings discord.com or a place of choice.
+- `-ping [IP/website]`: Pings discord.com or a place of choice. *This will freeze the bot for a bit!*
+- `-weather <place>`: Check the weather at a place of choice. *Units are Metric. This will freeze the bot for a bit!*
 
 **Bot Master** - can only be run by Bot Master (Hyperfresh#8080)
-- `-sh`: Run a shell command.
-- `-ps`: Run a powershell command.
+- `-sh <command>`: Run a shell command. *This will freeze the bot for a bit!*
+- `-ps <command>`: Run a powershell command. *This will freeze the bot for a bit!*
 - `-update`: Fetch and pull latest commits from the CAutomator repository, and then restart CAutomator.
-- `-py`: Run a python command.
+- `-py <command>`: Run a python command. *This will freeze the bot for a bit!*
 - `-rb`: Reboot CAutomator.
 - `-shutdown`: Shut down CAutomator.
-
 
 More commands to come!
