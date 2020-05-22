@@ -12,6 +12,7 @@
 - `-time`: Tells you current time in South Australia.
 - `-ping [IP/website]`: Pings discord.com or a place of choice. *This will freeze the bot for a bit!*
 - `-weather <place>`: Check the weather at a place of choice. *Units are Metric. This will freeze the bot for a bit!*
+- `-ytdl <youtube link> [mp3/mp4]`: Downloads a YouTube video and uploads to Discord as mp3 or mp4. **`mp3`** is default. *Keep in mind the bot freezes for a long time on MP4s!*
 
 **Bot Master** - can only be run by Bot Master (Hyperfresh#8080)
 - `-sh <command>`: Run a shell command. *This will freeze the bot for a bit!*
@@ -20,5 +21,6 @@
 - `-py <command>`: Run a python command. *This will freeze the bot for a bit!*
 - `-rb`: Reboot CAutomator.
 - `-shutdown`: Shut down CAutomator.
+- `-file <file>`: Get a file from within CAutomator's directory.
 
 More commands to come!
