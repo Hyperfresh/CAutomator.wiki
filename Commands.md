@@ -11,12 +11,13 @@ Don't literally type <>, [] etc.
 - `-speed`: See how fast my host's network is!
 - `-abspeed`: Tells you some info about the `-speed` command.
 - `-ping [IP/website]`: Pings discord.com by default, or a place of choice.
+- `-getdevcom <comments>`: Read comments from the Game Development Document. `<comments>` is a number
 
 # YouTube downloading
 `-ytdl <link> [mp3/mp4/list]` - Keep in mind there's an 8MB upload limit so your file may not upload!
 1. Download as MP3. `-ytdl <youtube link> [mp3]`. If no argument provided after link, video will be downloaded as MP3.
 2. Download as MP4. `-ytdl <youtube link> mp4`. Video will be downloaded, then compressed as much as possible, then uploaded.
-3. Download as zip of MP3s. Useful for downloading from a playlist. `-ytdl <youtube playlist> [list]`. 
+3. Download as zip of MP3s. Useful for downloading from a playlist. `-ytdl <youtube playlist> [list]`.
 
 # Weather
 `-weather <place> [-bom]`

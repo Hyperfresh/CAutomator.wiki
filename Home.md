@@ -1,4 +1,4 @@
-![cautomator logo](https://github.com/Hyperfresh8080/CAutomator/blob/master/cautomator.png?raw=true)
+![cautomator logo](https://github.com/Hyperfresh8080/CAutomator/blob/master/resources/logo.png?raw=true)
 # Welcome to the CAutomator wiki.
 
-CAutomator is a discord.py bot built by Hyperfresh#8080 for automating some tasks on a server.
+CAutomator is a Discord bot built on the discord.py framework. It automates tasks like custom roles, reading comments from a Google Doc and more.
